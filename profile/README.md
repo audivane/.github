@@ -11,7 +11,7 @@
   <a href="https://audivane.app">audivane.app</a>
 </p>
 
-**[Audivane DSP](https://github.com/audivane/dsp)** 0.14 runs on Linux with PipeWire and on Windows 11 x64 (experimental). The 64-bit float engine includes parametric EQ, FIR convolution, measured SOFA headphone crossfeed, and loudness-matched A/B tests. Inspect upsampling filters up to 8.4M taps and choose output rates up to 3.072 MHz.
+**[Audivane DSP](https://github.com/audivane/dsp)** 0.14 runs on Linux with PipeWire and on Windows 11 x64 (experimental). The 64-bit float engine includes parametric EQ, FIR convolution, measured SOFA headphone crossfeed, and loudness-matched A/B tests. Inspect upsampling filters up to 8.4M taps and choose output rates up to 3.072 MHz. [Release notes](https://github.com/audivane/dsp/releases/tag/0.14.0) · [Try the demo](https://audivane.app/dsp/demo/)
 
 - **Harmonics** simulates amplifier circuits as music plays. At the Standard solver rate, the class AB model matched ngspice across four reactive loads within 0.0043 dB of small-signal gain and 0.097° of phase. [Paper data and reproduction scripts](https://doi.org/10.5281/zenodo.24913223)
 - **On Linux**, PipeWire routes system audio through Audivane. The engine opens your DAC directly over ALSA.
