@@ -5,18 +5,18 @@
   </picture>
 </p>
 
-<h3 align="center">Open-source <em>audio DSP</em>, amp circuits, and blind ABX.</h3>
+<h3 align="center">Open-source <em>audio DSP</em>, real-time amp circuits, and blind ABX.</h3>
 
 <p align="center">
   <a href="https://audivane.app">audivane.app</a>
 </p>
 
-Audivane pairs system-wide 64-bit PipeWire DSP for Linux and ngspice-validated amp circuits with local browser ABX tests; Windows support is coming soon and FIR room calibration is in development.
+**[Audivane DSP](https://github.com/audivane/dsp)** processes system audio in 64-bit float on Linux with PipeWire. It includes parametric EQ, FIR convolution, measured SOFA headphone crossfeed, and loudness-matched A/B tests. Inspect upsampling filters up to 8.4M taps and choose output rates up to 3.072 MHz.
 
-**[Audivane DSP](https://github.com/audivane/dsp)**: System-wide 64-bit float audio DSP for Linux on PipeWire, with Windows support coming soon. Includes inspectable upsampling up to 3.072 MHz with up to 8.4M-tap FIR filters, parametric EQ, FIR convolution, measured SOFA headphone crossfeed, real-time nodal amp circuit harmonics validated against ngspice ([JAES / Zenodo archive](https://doi.org/10.5281/zenodo.24913223)), and loudness-matched A/B testing.
+- **Harmonics** simulates amplifier circuits as music plays. At the Standard solver rate, the class AB model matched ngspice across four reactive loads within 0.0043 dB of small-signal gain and 0.097° of phase. [Paper data and reproduction scripts](https://doi.org/10.5281/zenodo.24913223)
+- **Experimental Windows 11 x64 support** comes in 0.14. Compatible 64-bit players can select Audivane DSP or Audivane Direct without a virtual driver. The same installer adds system-wide outputs and per-app routing when Windows Test Mode is enabled.
+- **Room calibration** is in development. The tool measures speakers at multiple listening positions and exports mixed-phase FIR filters for Audivane DSP.
 
-**Room Calibration** (in development): Multi-position acoustic log-sweep measurement and mixed-phase FIR room correction exporting directly into Audivane DSP's convolution stage.
-
-**[Audivane ABX](https://github.com/audivane/abx)**: Blind ABX codec listening tests across 11 codecs in your browser using your own audio files. Decoding, alignment, and loudness matching run locally in WebAssembly with zero uploads, fixed trial counts, and binomial scoring. [Open at audivane.app/abx](https://audivane.app/abx/).
+**[Audivane ABX](https://github.com/audivane/abx)** lets you compare 11 codec options using your own music. Time alignment and loudness matching run locally in your browser. Your audio stays on your device. Each test uses a fixed number of trials and reports an exact binomial p-value. [Try ABX](https://audivane.app/abx/)
 
 Free software under AGPL-3.0-only. Maintained by [@Triet1402](https://github.com/Triet1402) ([triet1402.com](https://triet1402.com)).
